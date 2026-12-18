@@ -1,0 +1,485 @@
+{
+  "selfMode": false,
+  "ownerNumbers": [],
+  "ownerType": 2,
+  "welcomeType": 7,
+  "replyVariant": 11,
+  "menuVariant": 9,
+  "botAfk": {
+    "active": false
+  },
+  "cmdVn": false,
+  "autoSholatKota": {
+    "id": "1301",
+    "nama": "KOTA JAKARTA"
+  },
+  "onlyGc": false,
+  "onlyPc": false,
+  "giveaways": {},
+  "botMode": "public",
+  "audioMenu": true,
+  "transactionSessions": {},
+  "premiumUsers": [],
+  "similarity": true,
+  "goodbyeType": 7,
+  "onlyAdmin": false,
+  "selfAdmin": false,
+  "publicAdmin": false,
+  "_lastEnergiDefault": 99999,
+  "_lastEnergiPremium": 99999999,
+  "lastLimitReset": "2026-12-16T17:00:00.731Z",
+  "onlyThisGroup": null,
+  "autoJpm": {
+    "enabled": false,
+    "intervalMs": 900000,
+    "message": {},
+    "lastRun": 1774157878673,
+    "nextRun": 1774158778673
+  },
+  "jedaJpm": 10000,
+  "globalCustomReplies": [],
+  "panelCreateLastUsed": 1775377733441,
+  "autoJoinGc": false,
+  "autoSholat": false,
+  "errorLog": [],
+  "jpmBlacklist": [],
+  "bannedUsers": [],
+  "allmenuVariant": 6,
+  "menucatVariant": 5,
+  "notifMakan": {},
+  "storeProducts": [],
+  "storeTrxCounter": 3,
+  "storeTransactions": {},
+  "storeLists": [],
+  "autoReadSW": {
+    "enabled": true
+  },
+  "autoReactSW": {
+    "enabled": true,
+    "emoji": "🔥"
+  },
+  "customPaymentText": "",
+  "bcgcEnabled": false,
+  "scheduledMessages": [],
+  "pushAutoVcf": false,
+  "selfGroups": [],
+  "ownerNames": {},
+  "publicGroups": [],
+  "autoRead": false,
+  "contacts": {
+    "6285294126513@s.whatsapp.net": {
+      "jid": "6285294126513@s.whatsapp.net",
+      "name": "Manz store"
+    },
+    "6281959691627@s.whatsapp.net": {
+      "jid": "6281959691627@s.whatsapp.net",
+      "name": "082139968739 wa utma"
+    },
+    "6288298233953@s.whatsapp.net": {
+      "jid": "6288298233953@s.whatsapp.net",
+      "name": "PUNG STR"
+    },
+    "6285194765408@s.whatsapp.net": {
+      "jid": "6285194765408@s.whatsapp.net",
+      "name": "Lyzee Store"
+    },
+    "6285180120715@s.whatsapp.net": {
+      "jid": "6285180120715@s.whatsapp.net",
+      "name": "auto share #11"
+    },
+    "628972194529@s.whatsapp.net": {
+      "jid": "628972194529@s.whatsapp.net",
+      "name": "renita abigail49"
+    },
+    "6283831319291@s.whatsapp.net": {
+      "jid": "6283831319291@s.whatsapp.net",
+      "name": "Rrt"
+    },
+    "62881027345486@s.whatsapp.net": {
+      "jid": "62881027345486@s.whatsapp.net",
+      "name": "sof asa"
+    },
+    "6282214415835@s.whatsapp.net": {
+      "jid": "6282214415835@s.whatsapp.net",
+      "name": "ㅤᩙㅤ*§ïlǝ́ñt𝆭 ㅤꦸ͡𝖫úҳūя𝗒̈͠    ⎯⎯@연아.. `"
+    },
+    "6285641083879@s.whatsapp.net": {
+      "jid": "6285641083879@s.whatsapp.net",
+      "name": "MitraHost"
+    },
+    "6282263023024@s.whatsapp.net": {
+      "jid": "6282263023024@s.whatsapp.net",
+      "name": "valz cungpret"
+    },
+    "62895634986258@s.whatsapp.net": {
+      "jid": "62895634986258@s.whatsapp.net",
+      "name": "admin jb xenoryy shop"
+    },
+    "628832281486@s.whatsapp.net": {
+      "jid": "628832281486@s.whatsapp.net",
+      "name": "i'm ayaaaw💐"
+    },
+    "62895422801958@s.whatsapp.net": {
+      "jid": "62895422801958@s.whatsapp.net",
+      "name": "JS ALENA"
+    },
+    "6283852106465@s.whatsapp.net": {
+      "jid": "6283852106465@s.whatsapp.net",
+      "name": "mikha"
+    },
+    "6282177940433@s.whatsapp.net": {
+      "jid": "6282177940433@s.whatsapp.net",
+      "name": "Alshafa Adzillatul Humair"
+    },
+    "6285133424373@s.whatsapp.net": {
+      "jid": "6285133424373@s.whatsapp.net",
+      "name": "U"
+    },
+    "6288287687017@s.whatsapp.net": {
+      "jid": "6288287687017@s.whatsapp.net",
+      "name": "Hanz Store"
+    },
+    "6285659746054@s.whatsapp.net": {
+      "jid": "6285659746054@s.whatsapp.net",
+      "name": "𝗕𝗢𝗦 𝗧𝗨𝗔𝗡 𝗠𝗨𝗗𝗔 𝗥𝗬𝗢𝗨𝗨"
+    },
+    "6289650332450@s.whatsapp.net": {
+      "jid": "6289650332450@s.whatsapp.net",
+      "name": "Arzz store"
+    },
+    "628139649815@s.whatsapp.net": {
+      "jid": "628139649815@s.whatsapp.net",
+      "name": "jual"
+    },
+    "6283172603578@s.whatsapp.net": {
+      "jid": "6283172603578@s.whatsapp.net",
+      "name": "Tinar"
+    },
+    "6283861902726@s.whatsapp.net": {
+      "jid": "6283861902726@s.whatsapp.net",
+      "name": "Mudstore"
+    },
+    "6288975521843@s.whatsapp.net": {
+      "jid": "6288975521843@s.whatsapp.net",
+      "name": "lemon"
+    },
+    "6282297601363@s.whatsapp.net": {
+      "jid": "6282297601363@s.whatsapp.net",
+      "name": "WIENZ OWN PAPI GREY"
+    },
+    "6283867213452@s.whatsapp.net": {
+      "jid": "6283867213452@s.whatsapp.net",
+      "name": "Yggggg"
+    },
+    "6285820782112@s.whatsapp.net": {
+      "jid": "6285820782112@s.whatsapp.net",
+      "name": "Arga Store"
+    },
+    "6285137899909@s.whatsapp.net": {
+      "jid": "6285137899909@s.whatsapp.net",
+      "name": "Tikzz Str"
+    },
+    "6287769920229@s.whatsapp.net": {
+      "jid": "6287769920229@s.whatsapp.net",
+      "name": "raxzyy"
+    },
+    "6285977264418@s.whatsapp.net": {
+      "jid": "6285977264418@s.whatsapp.net",
+      "name": "𝘼𝙪𝙧𝙚𝙡𝙡 𝙞𝙢𝙥𝙪𝙩𝙨"
+    },
+    "6283161410778@s.whatsapp.net": {
+      "jid": "6283161410778@s.whatsapp.net",
+      "name": "𝘾𝙃𝙀𝙇𝙔𝙉 || 𝙆𝙐𝙎𝙐𝙎 𝙎𝙏𝙊𝙆 (𝘽𝙐𝙆𝘼𝙉 𝙒𝘼 𝙐𝙏𝘼𝙈𝘼)"
+    },
+    "6283185154215@s.whatsapp.net": {
+      "jid": "6283185154215@s.whatsapp.net",
+      "name": "axel"
+    },
+    "6285177228354@s.whatsapp.net": {
+      "jid": "6285177228354@s.whatsapp.net",
+      "name": "Xann"
+    },
+    "6285142299334@s.whatsapp.net": {
+      "jid": "6285142299334@s.whatsapp.net",
+      "name": "."
+    },
+    "6283126017369@s.whatsapp.net": {
+      "jid": "6283126017369@s.whatsapp.net",
+      "name": "liam. owner store gua"
+    },
+    "62883534624@s.whatsapp.net": {
+      "jid": "62883534624@s.whatsapp.net",
+      "name": "Nnnn"
+    },
+    "6285924400959@s.whatsapp.net": {
+      "jid": "6285924400959@s.whatsapp.net",
+      "name": "RZYYY STORE NOPE 2"
+    },
+    "628813770186@s.whatsapp.net": {
+      "jid": "628813770186@s.whatsapp.net",
+      "name": "hamz store"
+    },
+    "6285139774304@s.whatsapp.net": {
+      "jid": "6285139774304@s.whatsapp.net",
+      "name": "who"
+    },
+    "6289501833294@s.whatsapp.net": {
+      "jid": "6289501833294@s.whatsapp.net",
+      "name": "PAKBOS ZAMM MKR PUSAT EPEP [3294]"
+    },
+    "6285133848963@s.whatsapp.net": {
+      "jid": "6285133848963@s.whatsapp.net",
+      "name": "apantat"
+    },
+    "6289691938611@s.whatsapp.net": {
+      "jid": "6289691938611@s.whatsapp.net",
+      "name": "."
+    },
+    "6285872261657@s.whatsapp.net": {
+      "jid": "6285872261657@s.whatsapp.net",
+      "name": "dinznopenew own dims [1657]"
+    },
+    "6288340914667@s.whatsapp.net": {
+      "jid": "6288340914667@s.whatsapp.net",
+      "name": "GALANG || REGION JAKSEL"
+    },
+    "6285791030202@s.whatsapp.net": {
+      "jid": "6285791030202@s.whatsapp.net",
+      "name": "DANZ NOKOS"
+    },
+    "6283862455037@s.whatsapp.net": {
+      "jid": "6283862455037@s.whatsapp.net",
+      "name": "faris"
+    },
+    "6285129296193@s.whatsapp.net": {
+      "jid": "6285129296193@s.whatsapp.net",
+      "name": "j. sekarepku 🩵"
+    },
+    "6282312934025@s.whatsapp.net": {
+      "jid": "6282312934025@s.whatsapp.net",
+      "name": "Hello? I'm Alwaysriky-DcoderX"
+    },
+    "6288328535831@s.whatsapp.net": {
+      "jid": "6288328535831@s.whatsapp.net",
+      "name": "angga"
+    },
+    "6283187575787@s.whatsapp.net": {
+      "jid": "6283187575787@s.whatsapp.net",
+      "name": "Ratih rcskinofficial"
+    },
+    "6285768033849@s.whatsapp.net": {
+      "jid": "6285768033849@s.whatsapp.net",
+      "name": "Lanzz Store"
+    },
+    "6288809907757@s.whatsapp.net": {
+      "jid": "6288809907757@s.whatsapp.net",
+      "name": "fᨡw͟꩕niᩧę⎯wiᩙᩙƖ ˢᵗᵘᵈᵉⁿᵗ𝐒𝐌Λ𝐍𝐖𝐈ᗡΛ²⁴ GodsSix Stark 𝐌𝐚𝐠𝐚𝐧𝐠ˢᵐᵃʰᵃⁿ"
+    },
+    "6282154936688@s.whatsapp.net": {
+      "jid": "6282154936688@s.whatsapp.net",
+      "name": "khairyfa"
+    },
+    "6285659814648@s.whatsapp.net": {
+      "jid": "6285659814648@s.whatsapp.net",
+      "name": "𝗚𝗜𝗜 𝗧𝗠𝗩𝗡 || 𝗥𝗘𝗔𝗟³"
+    },
+    "628979539601@s.whatsapp.net": {
+      "jid": "628979539601@s.whatsapp.net",
+      "name": "PAKBOS ZAMM MKR ALL PT & ALL PP [601]"
+    },
+    "6289681654232@s.whatsapp.net": {
+      "jid": "6289681654232@s.whatsapp.net",
+      "name": "Liee"
+    },
+    "6283193926053@s.whatsapp.net": {
+      "jid": "6283193926053@s.whatsapp.net",
+      "name": "mang guszstore [125]"
+    },
+    "62895637050651@s.whatsapp.net": {
+      "jid": "62895637050651@s.whatsapp.net",
+      "name": "muansaa [50651]"
+    },
+    "6285895029270@s.whatsapp.net": {
+      "jid": "6285895029270@s.whatsapp.net",
+      "name": "CHAT NO YG GUA DI TKS YAA"
+    },
+    "628976731926@s.whatsapp.net": {
+      "jid": "628976731926@s.whatsapp.net",
+      "name": "blrzzz back era"
+    },
+    "62895637040873@s.whatsapp.net": {
+      "jid": "62895637040873@s.whatsapp.net",
+      "name": "rvl"
+    },
+    "6288241067442@s.whatsapp.net": {
+      "jid": "6288241067442@s.whatsapp.net",
+      "name": "Ucphc"
+    },
+    "6285846816230@s.whatsapp.net": {
+      "jid": "6285846816230@s.whatsapp.net",
+      "name": "Hann Store"
+    },
+    "6285183684918@s.whatsapp.net": {
+      "jid": "6285183684918@s.whatsapp.net",
+      "name": "din"
+    },
+    "6285764598540@s.whatsapp.net": {
+      "jid": "6285764598540@s.whatsapp.net",
+      "name": "putz"
+    },
+    "6285797082882@s.whatsapp.net": {
+      "jid": "6285797082882@s.whatsapp.net",
+      "name": "řijièlvłý aýsiè no lama kenon"
+    },
+    "6283879755840@s.whatsapp.net": {
+      "jid": "6283879755840@s.whatsapp.net",
+      "name": "lanzz"
+    },
+    "6288301618692@s.whatsapp.net": {
+      "jid": "6288301618692@s.whatsapp.net",
+      "name": "sapantat"
+    },
+    "6288305422528@s.whatsapp.net": {
+      "jid": "6288305422528@s.whatsapp.net",
+      "name": "HIHUUUUU"
+    },
+    "6285896669686@s.whatsapp.net": {
+      "jid": "6285896669686@s.whatsapp.net",
+      "name": "≠Dafztakash!!"
+    },
+    "6288307979759@s.whatsapp.net": {
+      "jid": "6288307979759@s.whatsapp.net",
+      "name": "Firxzzy nope 3"
+    },
+    "6288384155972@s.whatsapp.net": {
+      "jid": "6288384155972@s.whatsapp.net",
+      "name": "JANGAN CHAT NO BOT INI 📌"
+    },
+    "6283179648762@s.whatsapp.net": {
+      "jid": "6283179648762@s.whatsapp.net",
+      "name": "Salzz Storee"
+    },
+    "6282189645905@s.whatsapp.net": {
+      "jid": "6282189645905@s.whatsapp.net",
+      "name": "liaa"
+    },
+    "6288980365208@s.whatsapp.net": {
+      "jid": "6288980365208@s.whatsapp.net",
+      "name": "inichanya"
+    },
+    "628976310962@s.whatsapp.net": {
+      "jid": "628976310962@s.whatsapp.net",
+      "name": "REZZX STORE nope 2\n\nREZZX NOPE 2"
+    },
+    "6283851788814@s.whatsapp.net": {
+      "jid": "6283851788814@s.whatsapp.net",
+      "name": "ndraaseli"
+    },
+    "6285196739307@s.whatsapp.net": {
+      "jid": "6285196739307@s.whatsapp.net",
+      "name": "Hann"
+    },
+    "6285771062076@s.whatsapp.net": {
+      "jid": "6285771062076@s.whatsapp.net",
+      "name": "FanTzy sturr reall"
+    },
+    "6289692029560@s.whatsapp.net": {
+      "jid": "6289692029560@s.whatsapp.net",
+      "name": "vier"
+    },
+    "628139646015@s.whatsapp.net": {
+      "jid": "628139646015@s.whatsapp.net",
+      "name": "ridho asliee"
+    },
+    "6281213206029@s.whatsapp.net": {
+      "jid": "6281213206029@s.whatsapp.net",
+      "name": "~puput"
+    },
+    "6281244343328@s.whatsapp.net": {
+      "jid": "6281244343328@s.whatsapp.net",
+      "name": "REAL ADMIN UTAMA"
+    },
+    "6285124685616@s.whatsapp.net": {
+      "jid": "6285124685616@s.whatsapp.net",
+      "name": "Firxzy Nope 2"
+    },
+    "6285126411077@s.whatsapp.net": {
+      "jid": "6285126411077@s.whatsapp.net",
+      "name": "Oscar"
+    },
+    "6283177720643@s.whatsapp.net": {
+      "jid": "6283177720643@s.whatsapp.net",
+      "name": "Salz"
+    },
+    "6285833562705@s.whatsapp.net": {
+      "jid": "6285833562705@s.whatsapp.net",
+      "name": "dani nope 2"
+    },
+    "6283857356211@s.whatsapp.net": {
+      "jid": "6283857356211@s.whatsapp.net",
+      "name": "N4mxzV2"
+    },
+    "62895402695557@s.whatsapp.net": {
+      "jid": "62895402695557@s.whatsapp.net",
+      "name": "Denz"
+    },
+    "6289612960463@s.whatsapp.net": {
+      "jid": "6289612960463@s.whatsapp.net",
+      "name": "hasby"
+    },
+    "6285169917283@s.whatsapp.net": {
+      "jid": "6285169917283@s.whatsapp.net",
+      "name": "𝘾𝙃𝙀𝙇𝙔𝙉 || 𝙎𝙏𝙊𝙍𝙀 𝙆𝙐𝙎𝙐𝙎 𝙎𝙏𝙊𝙆"
+    },
+    "6285142621342@s.whatsapp.net": {
+      "jid": "6285142621342@s.whatsapp.net",
+      "name": "klz?"
+    },
+    "6283110601687@s.whatsapp.net": {
+      "jid": "6283110601687@s.whatsapp.net",
+      "name": "sipit"
+    },
+    "6285696154637@s.whatsapp.net": {
+      "jid": "6285696154637@s.whatsapp.net",
+      "name": "kaell"
+    },
+    "6283863844537@s.whatsapp.net": {
+      "jid": "6283863844537@s.whatsapp.net",
+      "name": "dedddd"
+    },
+    "6289681861351@s.whatsapp.net": {
+      "jid": "6289681861351@s.whatsapp.net",
+      "name": "wannsiuuu"
+    },
+    "6287770907255@s.whatsapp.net": {
+      "jid": "6287770907255@s.whatsapp.net",
+      "name": "xavier / 36"
+    },
+    "6283186018554@s.whatsapp.net": {
+      "jid": "6283186018554@s.whatsapp.net",
+      "name": "max rekber"
+    },
+    "6283174422131@s.whatsapp.net": {
+      "jid": "6283174422131@s.whatsapp.net",
+      "name": "suka isian"
+    },
+    "62883274490@s.whatsapp.net": {
+      "jid": "62883274490@s.whatsapp.net",
+      "name": "cellótzỳp"
+    },
+    "923076983491@s.whatsapp.net": {
+      "jid": "923076983491@s.whatsapp.net",
+      "name": "king"
+    }
+  },
+  "notiflimit": false,
+  "pgTopups": {},
+  "pgPayments": {},
+  "storeAutoProducts": [],
+  "allmenuAudioStyle": 3,
+  "sitagrup": {},
+  "srtEnabled": true,
+  "autobio_text": "",
+  "autobio_status": false,
+  "capprem": {}
+}

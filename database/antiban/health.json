@@ -1,0 +1,225 @@
+{
+  "overallStatus": "healthy",
+  "uptime": 46800,
+  "uptimeHuman": "13j 0m 0d",
+  "connectionOk": true,
+  "lastConnected": "17/12/2026, 06.56.40",
+  "disconnects": 0,
+  "recentErrors": 0,
+  "riskScore": 0,
+  "riskLevel": "low",
+  "prediction": {
+    "trend": "stable",
+    "slope": "0.00",
+    "predicted5min": 0,
+    "confidence": 1
+  },
+  "queue": {
+    "pending": 0,
+    "paused": false,
+    "pauseUntil": null,
+    "perMinute": 0,
+    "perHour": 0,
+    "perDay": 0,
+    "totalSent": 0,
+    "processing": false,
+    "errorCount": 0,
+    "uniqueJidsThisHour": 0,
+    "priorities": {
+      "critical": 0,
+      "high": 0,
+      "normal": 0,
+      "low": 0,
+      "background": 0
+    }
+  },
+  "warmup": {
+    "active": false,
+    "completed": false,
+    "trustScore": 100
+  },
+  "idle": {
+    "active": false,
+    "until": null,
+    "remaining": null,
+    "totalIdles": 13,
+    "history": [
+      {
+        "ts": "16/12/2026, 22.44.23",
+        "duration": "9min"
+      },
+      {
+        "ts": "17/12/2026, 00.09.09",
+        "duration": "6min"
+      },
+      {
+        "ts": "17/12/2026, 00.39.15",
+        "duration": "22min"
+      },
+      {
+        "ts": "17/12/2026, 01.16.36",
+        "duration": "18min"
+      },
+      {
+        "ts": "17/12/2026, 02.22.11",
+        "duration": "16min"
+      },
+      {
+        "ts": "17/12/2026, 03.03.42",
+        "duration": "20min"
+      },
+      {
+        "ts": "17/12/2026, 03.53.47",
+        "duration": "18min"
+      },
+      {
+        "ts": "17/12/2026, 04.37.55",
+        "duration": "14min"
+      },
+      {
+        "ts": "17/12/2026, 05.25.02",
+        "duration": "20min"
+      },
+      {
+        "ts": "17/12/2026, 06.07.43",
+        "duration": "14min"
+      }
+    ]
+  },
+  "safeMode": {
+    "active": false
+  },
+  "reconnect": {
+    "attemptsInWindow": 0,
+    "backoffLevel": 0,
+    "totalLifetime": 0,
+    "successStreak": 6,
+    "failStreak": 0,
+    "circuitState": "closed",
+    "lastAttempt": "-",
+    "recentHistory": [],
+    "recentDisconnectReasons": []
+  },
+  "factors": [],
+  "interaction": {
+    "health": "healthy",
+    "outboundPerHour": 0,
+    "inboundPerHour": 0,
+    "ratio": "1.00",
+    "totalContacts": 0,
+    "activeContacts": 0,
+    "newContactsNoReply": 0,
+    "issues": []
+  },
+  "connection": {
+    "quality": "good",
+    "avgLatency5min": "0ms",
+    "reconnects10min": 0,
+    "errors5min": 0,
+    "totalLatencyPts": 0,
+    "qualityHistory": []
+  },
+  "degradation": {
+    "level": 0,
+    "levelName": "normal",
+    "since": "-",
+    "reason": "",
+    "config": {
+      "name": "normal",
+      "sendMultiplier": 1,
+      "skipMedia": false,
+      "skipGroups": false,
+      "skipBroadcast": false
+    }
+  },
+  "anomaly": {
+    "calibrated": false,
+    "violationCount": 0
+  },
+  "heartbeat": {
+    "status": "running",
+    "lastBeat": "17/12/2026, 06.55.05",
+    "beatCount": 153,
+    "missedBeats": 0,
+    "ageMs": 161628
+  },
+  "presence": {
+    "currentState": "unavailable",
+    "transitionCount": 43,
+    "recentHistory": [
+      {
+        "ts": "17/12/2026, 01.34.44",
+        "from": "available",
+        "to": "unavailable",
+        "circadian": "0.04"
+      },
+      {
+        "ts": "17/12/2026, 01.38.45",
+        "from": "available",
+        "to": "unavailable",
+        "circadian": "0.05"
+      },
+      {
+        "ts": "17/12/2026, 02.41.33",
+        "from": "available",
+        "to": "unavailable",
+        "circadian": "0.08"
+      },
+      {
+        "ts": "17/12/2026, 03.29.13",
+        "from": "available",
+        "to": "unavailable",
+        "circadian": "0.06"
+      },
+      {
+        "ts": "17/12/2026, 04.13.45",
+        "from": "available",
+        "to": "unavailable",
+        "circadian": "0.06"
+      },
+      {
+        "ts": "17/12/2026, 04.54.35",
+        "from": "available",
+        "to": "unavailable",
+        "circadian": "0.05"
+      },
+      {
+        "ts": "17/12/2026, 05.20.25",
+        "from": "unavailable",
+        "to": "available",
+        "circadian": "0.08"
+      },
+      {
+        "ts": "17/12/2026, 05.47.33",
+        "from": "available",
+        "to": "unavailable",
+        "circadian": "0.13"
+      },
+      {
+        "ts": "17/12/2026, 06.23.33",
+        "from": "available",
+        "to": "unavailable",
+        "circadian": "0.35"
+      },
+      {
+        "ts": "17/12/2026, 06.55.14",
+        "from": "unavailable",
+        "to": "available",
+        "circadian": "0.60"
+      }
+    ]
+  },
+  "poisson": {
+    "rate": 0.2,
+    "fit": "insufficient_data"
+  },
+  "circadian": {
+    "active": true,
+    "multiplier": "61%"
+  },
+  "delayAnalytics": {},
+  "entropy": {
+    "status": "insufficient_data"
+  },
+  "savedAt": "2026-12-17T06:57:46.943Z"
+}
